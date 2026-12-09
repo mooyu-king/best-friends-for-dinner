@@ -1,4 +1,4 @@
 :HL["/_next/static/css/b38886ed8d73b061.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"trapped-with-jester","h":96,"c":"$Q2"}]]
-0:{"b":"oLv-pziAvl7JzPCSQXkAg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KGdihSE6QcZv32mmi3w1v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
